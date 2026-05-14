@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37031c56daee42f4e90191326d8a751c, type: 3}
+  m_Name: BuildingCatalogData
+  m_EditorClassIdentifier: 
+  _categories:
+  - category: Networks
+    prefabs:
+    - {fileID: 2942257716584243816, guid: f906085f388ffd64392b3f8c7ec71076, type: 3}
+    - {fileID: 5943336513845608573, guid: 22c9e7866cd3d8644ac21148e4643f88, type: 3}
+    - {fileID: 4582140394199643274, guid: 00aee7dea8f3ef9469bf66a1d6fe3402, type: 3}
+  - category: Platforms
+    prefabs:
+    - {fileID: 7661605289228780882, guid: a8de6c4f4fb132f4eac54ad512256a2d, type: 3}
+    - {fileID: 7661605289228780882, guid: c26885acfced57c4b8a17e0500e6f202, type: 3}
+  - category: Portals
+    prefabs:
+    - {fileID: 8539085134237779867, guid: c5aed8b0663c2ac408df5084650f1d54, type: 3}
+    - {fileID: 8396606249710985204, guid: 7e560d7ce6d768c479a722b39f6386ef, type: 3}
+    - {fileID: 8539085134237779867, guid: 799b0fba0aa210e4ca74177c4bec3cf5, type: 3}
+  - category: Processor
+    prefabs:
+    - {fileID: 4582140394199643274, guid: d14d24c7b16a092438791eb2c4ce5e12, type: 3}
+    - {fileID: 7916581029541324637, guid: 8d3e00024eefebc41a23d352ec72a592, type: 3}
+    - {fileID: 4582140394199643274, guid: f756c58562e2a6447a72b43c4673297e, type: 3}
+  - category: Storage
+    prefabs:
+    - {fileID: 5381510260834480666, guid: 3e6dafeae858255498d605ddf37ddc70, type: 3}

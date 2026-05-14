@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b4508a26d01b3240a616d11fcfba05f, type: 3}
+  m_Name: Demolish 4 Buildings
+  m_EditorClassIdentifier: 
+  objectiveId: demolish.id
+  displayName: Demolish 4 Buildings
+  description: Demolish 4 Buildings
+  triggerType: 1
+  targetName: Ruins
+  requiredCount: 4
+  icon: {fileID: 21300000, guid: e9485ba8994cfc346b5ebb14075b780a, type: 3}
+  dependencies: []

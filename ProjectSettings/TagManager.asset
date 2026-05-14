@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - DroppedItem
+  - DemolishModeToggle
+  - PlayerInventory
+  - ProgressScreen
+  - Notification
+  - BlacksmithSpawner
+  - BlacksmithHammer
+  - BlacksmithCollector
+  - BlacksmithDragplane
+  - GrindMillTrigger1
+  - GrindMillTrigger2
+  - GrindMillTrigger3
+  - GrindMillTrigger4
+  - ShopSpawner1
+  - ShopSpawner2
+  - ShopSpawner3
+  - ShopCollector
+  - ShopDragplane
+  - DemoEndWindow
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Icon Generator
+  - Water
+  - UI
+  - Mine
+  - Blacksmith
+  - Grind Mill
+  - Shop
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

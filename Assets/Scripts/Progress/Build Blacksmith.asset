@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b4508a26d01b3240a616d11fcfba05f, type: 3}
+  m_Name: Build Blacksmith
+  m_EditorClassIdentifier: 
+  objectiveId: buildblacksmith.id
+  displayName: Build Blacksmith
+  description: Build a Blacksmith
+  triggerType: 0
+  targetName: Blacksmith
+  requiredCount: 1
+  icon: {fileID: 21300000, guid: ec377685368e93848ab8ae0e892d6566, type: 3}
+  dependencies:
+  - {fileID: 11400000, guid: 135c6ac35492ea94f9f40b9d04d6bbc4, type: 2}
+  - {fileID: 11400000, guid: 11e3c133147733a44889013307e7dd78, type: 2}
